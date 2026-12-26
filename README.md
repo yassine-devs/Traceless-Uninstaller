@@ -17,7 +17,8 @@ Pick an app and Traceless starts its own uninstaller. Then it looks for what is 
 - **Quick clean** for temporary files, and a search in the whole PC.
 - **Protected**: Windows folders and vital registry keys cannot be selected.
 - **10 colour themes**, in English, French and Arabic. Full screen with F11.
-- **No account, no ads, nothing sent online.**
+- **Updates in one click**: once a day at most, Traceless asks GitHub if there is a new version. Nothing is installed without your click.
+- **No account, no ads, and nothing about you or your PC is sent.**
 
 | Leftovers | Removed apps | Settings |
 |---|---|---|
@@ -40,7 +41,8 @@ Désinstalle tes applis, puis montre et enlève les fichiers, raccourcis et clé
 - **Tu peux revenir en arrière** : les restes vont dans la Corbeille par défaut, et la page Restaurer marche pendant 7 jours.
 - **Restes d'anciennes applis**, avec un conseil et des raisons.
 - **Vieux installateurs, copies exactes et téléchargements inachevés.**
-- **Pas de compte, pas de pub, rien n'est envoyé sur internet.**
+- **Mises à jour en un clic** : une fois par jour au maximum, Traceless demande à GitHub s'il y a une nouvelle version. Rien ne s'installe sans ton clic.
+- **Pas de compte, pas de pub, et rien n'est envoyé sur toi ou ton PC.**
 
 Un problème ou une idée ? Écris-le dans les [issues](../../issues).
 
@@ -53,7 +55,8 @@ Un problème ou une idée ? Écris-le dans les [issues](../../issues).
 - ترى القائمة كاملة قبل حذف أي شيء.
 - ملفاتك تُعرض ولا تُحدَّد نيابة عنك.
 - استعد الملفات ومدخلات السجل خلال 7 أيام.
-- بدون حساب وبدون إعلانات ولا يُرسَل أي شيء عبر الإنترنت.
+- تحديث بنقرة واحدة: مرة واحدة في اليوم على الأكثر، يسأل Traceless موقع GitHub إن كانت هناك نسخة جديدة. لا يُثبَّت شيء دون نقرتك.
+- بدون حساب وبدون إعلانات، ولا يُرسَل أي شيء عنك أو عن حاسوبك.
 
 </div>
 
