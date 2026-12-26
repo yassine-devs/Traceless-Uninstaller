@@ -1,10 +1,10 @@
-<p align="center"><img src="images/icon.png" width="110" alt="Traceless Uninstaller icon"></p>
+<p align="center"><img src="images/images/icon.png" width="110" alt="Traceless Uninstaller icon"></p>
 <h1 align="center">Traceless Uninstaller</h1>
 <p align="center">Uninstall Windows apps, then see and remove the files, shortcuts and registry entries they leave behind.</p>
 <p align="center"><b>Coming soon to the Microsoft Store, free.</b></p>
 <p align="center"><a href="#english">English</a> | <a href="#français">Français</a> | <a href="#العربية">العربية</a></p>
 
-![All your apps in one list](images/all-apps.png)
+![All your apps in one list](images/images/all-apps.png)
 
 ## English
 
@@ -22,7 +22,7 @@ Pick an app and Traceless starts its own uninstaller. Then it looks for what is 
 
 | Leftovers | Removed apps | Settings |
 |---|---|---|
-| ![Leftovers of an app](images/leftovers.png) | ![Leftovers of apps removed long ago](images/removed-apps.png) | ![Settings](images/settings.png) |
+| ![Leftovers of an app](images/images/leftovers.png) | ![Leftovers of apps removed long ago](images/images/removed-apps.png) | ![Settings](images/images/settings.png) |
 
 ### Why does it ask for administrator rights?
 
