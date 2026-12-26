@@ -1,7 +1,6 @@
 <p align="center"><img src="images/images/icon.png" width="110" alt="Traceless Uninstaller icon"></p>
 <h1 align="center">Traceless Uninstaller</h1>
 <p align="center">Uninstall Windows apps, then see and remove the files, shortcuts and registry entries they leave behind.</p>
-<p align="center"><b>Coming soon to the Microsoft Store, free.</b></p>
 <p align="center"><a href="#english">English</a> | <a href="#français">Français</a> | <a href="#العربية">العربية</a></p>
 
 ![All your apps in one list](images/images/all-apps.png)
@@ -43,7 +42,7 @@ Désinstalle tes applis, puis montre et enlève les fichiers, raccourcis et clé
 - **Vieux installateurs, copies exactes et téléchargements inachevés.**
 - **Pas de compte, pas de pub, rien n'est envoyé sur internet.**
 
-**Bientôt gratuit sur le Microsoft Store.** Un problème ou une idée ? Écris-le dans les [issues](../../issues).
+Un problème ou une idée ? Écris-le dans les [issues](../../issues).
 
 ## العربية
 
@@ -55,8 +54,6 @@ Désinstalle tes applis, puis montre et enlève les fichiers, raccourcis et clé
 - ملفاتك تُعرض ولا تُحدَّد نيابة عنك.
 - استعد الملفات ومدخلات السجل خلال 7 أيام.
 - بدون حساب وبدون إعلانات ولا يُرسَل أي شيء عبر الإنترنت.
-
-**قريباً مجاناً في متجر مايكروسوفت.**
 
 </div>
 
