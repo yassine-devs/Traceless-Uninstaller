@@ -1,6 +1,7 @@
 <p align="center"><img src="images/images/icon.png" width="110" alt="Traceless Uninstaller icon"></p>
 <h1 align="center">Traceless Uninstaller</h1>
 <p align="center">Uninstall Windows apps, then see and remove the files, shortcuts and registry entries they leave behind.</p>
+<p align="center"><b><a href="https://github.com/yassine-devs/Traceless-Uninstaller/releases/latest/download/Traceless-Setup.exe">Download for Windows, free</a></b></p>
 <p align="center"><a href="#english">English</a> | <a href="#français">Français</a> | <a href="#العربية">العربية</a></p>
 
 ![All your apps in one list](images/images/all-apps.png)
@@ -44,6 +45,8 @@ Désinstalle tes applis, puis montre et enlève les fichiers, raccourcis et clé
 - **Mises à jour en un clic** : une fois par jour au maximum, Traceless demande à GitHub s'il y a une nouvelle version. Rien ne s'installe sans ton clic.
 - **Pas de compte, pas de pub, et rien n'est envoyé sur toi ou ton PC.**
 
+**[Télécharger gratuitement pour Windows](https://github.com/yassine-devs/Traceless-Uninstaller/releases/latest/download/Traceless-Setup.exe)**
+
 Un problème ou une idée ? Écris-le dans les [issues](../../issues).
 
 ## العربية
@@ -57,6 +60,8 @@ Un problème ou une idée ? Écris-le dans les [issues](../../issues).
 - استعد الملفات ومدخلات السجل خلال 7 أيام.
 - تحديث بنقرة واحدة: مرة واحدة في اليوم على الأكثر، يسأل Traceless موقع GitHub إن كانت هناك نسخة جديدة. لا يُثبَّت شيء دون نقرتك.
 - بدون حساب وبدون إعلانات، ولا يُرسَل أي شيء عنك أو عن حاسوبك.
+
+**[تحميل مجاني لويندوز](https://github.com/yassine-devs/Traceless-Uninstaller/releases/latest/download/Traceless-Setup.exe)**
 
 </div>
 
